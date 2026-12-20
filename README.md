@@ -1,4 +1,4 @@
-# dockgen — Docker Project Scaffold
+# DockForge — Docker Project Scaffold
 
 A CLI tool to scaffold Dockerised projects for Python, FastAPI, React, Vue, Next.js, and Angular — with a fully interactive terminal UI and arrow-key navigation.
 
